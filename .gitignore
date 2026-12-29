@@ -1,0 +1,12 @@
+# PlatformIO & Python build/cache files
+firmware/.pio/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
